@@ -1,0 +1,17 @@
+Start up script used:
+
+#!/bin/bash
+apt update
+apt install -y nginx
+systemctl enable nginx
+systemctl start nginx
+
+
+Command used to create the Stress:
+sudo apt update
+sudo apt install -y stress
+stress --cpu 2 --timeout 600
+
+
+
+
